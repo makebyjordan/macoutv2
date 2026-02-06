@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mac Out — Recommerce Premium</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <p class="notice">Equipos certificados · 1 año de garantía · Envío 24h</p>
+        <h1>Reacondicionados premium listos para un nuevo ciclo</h1>
+        <p>
+          Seleccionamos los mejores MacBook e iMac del mercado de recompra. Cada unidad
+          pasa por 45 puntos de control para que solo tengas que preocuparte de encender y
+          crear.
+        </p>
+        <div class="actions" style="justify-content: center; margin-top: 2rem">
+          <a class="button" href="#productos">Ver catálogo</a>
+          <a class="button" style="background: transparent; color: var(--text); border: 1px solid var(--border)" href="/dashboard">
+            Acceder al panel
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="productos">
+        <div class="container">
+          <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem">
+            <div>
+              <p class="notice" style="display: inline-flex">Inventario actualizado en tiempo real</p>
+              <h2>Equipos disponibles</h2>
+              <p>Seleccionamos modelos con la mejor relación rendimiento / precio.</p>
+            </div>
+            <div>
+              <select id="sortProducts" style="padding: 0.75rem 1rem; border-radius: 999px; border: 1px solid var(--border); background: var(--card); color: var(--text)">
+                <option value="recent">Más recientes</option>
+                <option value="price-asc">Menor precio</option>
+                <option value="price-desc">Mayor precio</option>
+              </select>
+            </div>
+          </div>
+          <div class="grid" id="productGrid" style="margin-top: 2rem"></div>
+        </div>
+      </section>
+
+      <section id="testimonios" style="background: var(--bg-light)">
+        <div class="container">
+          <h2>Lo que dicen nuestros clientes</h2>
+          <div class="grid" id="testimonialGrid" style="margin-top: 2rem"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer style="padding: 2rem 1.5rem; text-align: center; color: var(--muted)">
+      <p>© <span id="year"></span> Mac Out. Recommerce con garantía real.</p>
+    </footer>
+
+    <script type="module" src="/js/landing.js"></script>
+  </body>
+</html>

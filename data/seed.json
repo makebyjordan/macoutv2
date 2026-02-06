@@ -1,0 +1,95 @@
+{
+  "products": [
+    {
+      "id": "cmjkg4h1r0005gdg6mgr2bjdz",
+      "name": "iMac 27 i7 / 32GB RAM / 1TB SSD",
+      "description": "iMac 27 i7 / 32GB RAM / 1TB SSD",
+      "image": "https://cdn.wallapop.com/images/10420/k0/8f/__/c10420p1209717375/i6159677623.jpg?pictureSize=W640",
+      "price": 449,
+      "buyLink": "https://es.wallapop.com/item/imac-27-i7-32gb-ram-1tb-ssd-1209717375",
+      "createdAt": "2025-12-24T20:08:00.591Z",
+      "updatedAt": "2025-12-24T23:05:54.745Z"
+    },
+    {
+      "id": "cmke6w3ch0000dbqui2wypmuw",
+      "name": "MACBOOK PRO 15\" I7 TURBO / 16GB RAM / SSD 500GB",
+      "description": "Oferta MacBook Pro 15” i7 turbo, 16GB RAM, SSD 500GB",
+      "image": "https://cdn.wallapop.com/images/10420/k5/ay/__/c10420p1218232491/i6212295807.jpg?pictureSize=W640",
+      "price": 449,
+      "buyLink": "https://es.wallapop.com/item/macbook-pro-15-i7-16gb-ram-500gb-ssd-1218232491",
+      "createdAt": "2026-01-14T15:42:38.057Z",
+      "updatedAt": "2026-01-14T15:42:59.330Z"
+    },
+    {
+      "id": "cmke6zf130001dbquwlvhmy1o",
+      "name": "MACBOOK AIR 13\" I5 TUR / 8GB RAM / SSD 256",
+      "description": "MacBook Air 13” 2019 i5 turbo, 8GB RAM, SSD 256GB",
+      "image": "https://cdn.wallapop.com/images/10420/jq/kn/__/c10420p1193490471/i6031067219.jpg?pictureSize=W640",
+      "price": 389,
+      "buyLink": "https://es.wallapop.com/item/macbook-air-13-2019-i5-8gb-ram-ssd-256gb-1193490471",
+      "createdAt": "2026-01-14T15:45:13.379Z",
+      "updatedAt": "2026-01-14T15:45:13.379Z"
+    },
+    {
+      "id": "cmjkg4gw50004gdg6dn0v5xbc",
+      "name": "MacBook Pro 13 2019 i5 / 16GB RAM / 256GB SSD",
+      "description": "MacBook Pro 13 2019 i5 con 16GB RAM y 256GB SSD",
+      "image": "https://cdn.wallapop.com/images/10420/jx/bu/__/c10420p1204837792/i6128541815.jpg?pictureSize=W640",
+      "price": 399,
+      "buyLink": "https://es.wallapop.com/item/macbook-pro-13-2019-i5-16gb-ram-256gb-ssd-1204837792",
+      "createdAt": "2025-12-24T20:08:00.390Z",
+      "updatedAt": "2025-12-24T23:02:27.807Z"
+    },
+    {
+      "id": "cmjkg4gqk0003gdg63x527t9f",
+      "name": "MacBook Pro 13 2019 i7 16GB RAM 256GB SSD",
+      "description": "MacBook Pro 13 2019 i7 con 16GB RAM",
+      "image": "https://cdn.wallapop.com/images/10420/k0/8d/__/c10420p1209714750/i6159660450.jpg?pictureSize=W640",
+      "price": 470,
+      "buyLink": "https://es.wallapop.com/item/macbook-pro-13-2019-i7-8gb-ram-256gb-ssd-1209714750",
+      "createdAt": "2025-12-24T20:08:00.189Z",
+      "updatedAt": "2025-12-24T23:05:25.462Z"
+    },
+    {
+      "id": "cmjkmfwu00000gdkpgrro9qxm",
+      "name": "MacBook Pro 14 2021 M1 Pro 16GB RAM 500GB SSD",
+      "description": "MacBook Pro 14 2021 con chip M1 Pro",
+      "image": "https://cdn.wallapop.com/images/10420/k1/7f/__/c10420p1211349499/i6169168080.jpg?pictureSize=W640",
+      "price": 849,
+      "buyLink": "https://es.wallapop.com/item/macbook-pro-14-2021-m1-pro-16gb-ram-500gb-ssd-1211349499",
+      "createdAt": "2025-12-24T23:04:51.922Z",
+      "updatedAt": "2025-12-24T23:04:51.922Z"
+    },
+    {
+      "id": "cmjkg4gfh0001gdg6ztq2024g",
+      "name": "MacBook Pro 14 2021 M1 Pro 32GB RAM 500GB SSD",
+      "description": "MacBook Pro 14 2021 M1 Pro con 32GB RAM",
+      "image": "https://cdn.wallapop.com/images/10420/jz/0l/__/c10420p1207671565/i6147290788.jpg?pictureSize=W640",
+      "price": 949,
+      "buyLink": "https://es.wallapop.com/item/macbook-pro-14-2021-m1-pro-32gb-ram-500gb-ssd-1207671565",
+      "createdAt": "2025-12-24T20:07:59.789Z",
+      "updatedAt": "2025-12-24T23:04:20.326Z"
+    }
+  ],
+  "transactions": [],
+  "testimonials": [
+    {
+      "id": "testimonial-1",
+      "name": "Laura",
+      "review": "Compré un MacBook reacondicionado y llegó impecable.",
+      "stars": 5,
+      "avatar": "https://i.pravatar.cc/150?img=47",
+      "createdAt": "2026-01-10T12:00:00.000Z",
+      "updatedAt": "2026-01-10T12:00:00.000Z"
+    },
+    {
+      "id": "testimonial-2",
+      "name": "Carlos",
+      "review": "Entrega rápida y atención muy cercana.",
+      "stars": 4,
+      "avatar": "https://i.pravatar.cc/150?img=52",
+      "createdAt": "2026-01-11T12:00:00.000Z",
+      "updatedAt": "2026-01-11T12:00:00.000Z"
+    }
+  ]
+}
